@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+psycopg2-binary
+transformers
+datasets
+torch
+torchvision
+torchaudio
+scikit-learn
+evaluate
+accelerate
+langdetect
+protobuf
