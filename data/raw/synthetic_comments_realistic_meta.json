@@ -1,0 +1,27 @@
+{
+  "total_generated": 950,
+  "successful": 943,
+  "failed": 7,
+  "retries": 0,
+  "by_language": {
+    "english": 443,
+    "hindi": 250,
+    "hinglish": 250
+  },
+  "by_length": {
+    "short": 273,
+    "medium": 413,
+    "long": 257
+  },
+  "by_sentiment": {
+    "positive": 333,
+    "neutral": 264,
+    "negative": 346
+  },
+  "config": {
+    "model": "qwen2.5-7b-instruct-uncensored",
+    "temperature": 0.75,
+    "top_p": 0.9,
+    "seed": null
+  }
+}

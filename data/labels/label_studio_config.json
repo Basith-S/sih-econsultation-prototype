@@ -1,0 +1,17 @@
+{
+  "title": "E-Consultation Comment Annotation",
+  "description": "Sentiment and stance classification for public comments",
+  "labels_config": "<View>\n  <Header value=\"Comment Annotation\"/>\n  \n  <Text name=\"text\" value=\"$text\"/>\n  \n  <Header value=\"Sentiment\" size=\"4\"/>\n  <Choices name=\"sentiment\" toName=\"text\" choice=\"single\" showInline=\"true\">\n    <Choice value=\"positive\"/>\n    <Choice value=\"neutral\"/>\n    <Choice value=\"negative\"/>\n  </Choices>\n  \n  <Header value=\"Sentiment Intensity\" size=\"4\"/>\n  <Choices name=\"sentiment_intensity\" toName=\"text\" choice=\"single\" showInline=\"true\">\n    <Choice value=\"0\" hint=\"Low/Weak\"/>\n    <Choice value=\"1\" hint=\"Medium/Moderate\"/>\n    <Choice value=\"2\" hint=\"High/Strong\"/>\n  </Choices>\n  \n  <Header value=\"Topic Tag\" size=\"4\"/>\n  <TextArea name=\"topic\" toName=\"text\" placeholder=\"Enter topic or theme (e.g., healthcare, education, infrastructure)\" rows=\"2\"/>\n  \n  <Header value=\"Review Flag\" size=\"4\"/>\n  <Choices name=\"needs_human_review\" toName=\"text\" choice=\"single\">\n    <Choice value=\"true\" hint=\"Mark for additional human review\"/>\n    <Choice value=\"false\" hint=\"No additional review needed\"/>\n  </Choices>\n  \n</View>",
+  "sampling": "Sequential",
+  "show_instruction": true,
+  "show_skip_button": true,
+  "enable_empty_annotation": false,
+  "show_annotation_history": true,
+  "organization": null,
+  "color": "#42a5f5",
+  "maximum_annotations": 1,
+  "is_published": true,
+  "model_version": "",
+  "is_draft": false,
+  "instruction": "# Annotation Guidelines\n\n## Sentiment\nClassify the overall emotional tone of the comment:\n- **Positive**: Supportive, appreciative, favorable\n- **Neutral**: Factual, informational, balanced\n- **Negative**: Critical, concerned, opposed\n\n## Sentiment Intensity\nRate the strength of the sentiment:\n- **0**: Low/Weak - Subtle emotional tone\n- **1**: Medium/Moderate - Clear but measured emotion\n- **2**: High/Strong - Very emphatic or emotional\n\n## Topic Tag\nEnter the main subject or theme (e.g., healthcare, education, infrastructure, policy, etc.)\n\n## Needs Human Review\nCheck if the comment contains:\n- Risk keywords (urgent, critical, dangerous)\n- Legal/policy references\n- Ambiguous or complex sentiment\n- Code-switching or multilingual content"
+}

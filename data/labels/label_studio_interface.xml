@@ -1,0 +1,29 @@
+<View>
+  <Header value="Comment Annotation"/>
+  
+  <Text name="text" value="$text"/>
+  
+  <Header value="Sentiment" size="4"/>
+  <Choices name="sentiment" toName="text" choice="single" showInline="true">
+    <Choice value="positive"/>
+    <Choice value="neutral"/>
+    <Choice value="negative"/>
+  </Choices>
+  
+  <Header value="Sentiment Intensity" size="4"/>
+  <Choices name="sentiment_intensity" toName="text" choice="single" showInline="true">
+    <Choice value="0" hint="Low/Weak"/>
+    <Choice value="1" hint="Medium/Moderate"/>
+    <Choice value="2" hint="High/Strong"/>
+  </Choices>
+  
+  <Header value="Topic Tag" size="4"/>
+  <TextArea name="topic" toName="text" placeholder="Enter topic or theme (e.g., healthcare, education, infrastructure)" rows="2"/>
+  
+  <Header value="Review Flag" size="4"/>
+  <Choices name="needs_human_review" toName="text" choice="single">
+    <Choice value="true" hint="Mark for additional human review"/>
+    <Choice value="false" hint="No additional review needed"/>
+  </Choices>
+  
+</View>
